@@ -1,0 +1,41 @@
+{
+ "schemaVersion": 1,
+ "id": "2026-12-10-1603-today-s-pix-1a-test",
+ "status": "test",
+ "brand": "today's pix",
+ "templateSet": "1a",
+ "aspect": "4:5 (1080×1350)",
+ "issue": {
+  "id": "post_5af00c6d-4369-4a43-b80a-73200c9f3164",
+  "title": "Press play on your next obsession",
+  "url": "https://newsletters.pix-media.com/p/press-play-on-your-next-obsession"
+ },
+ "caption": "Video game adaptations used to be a punchline. Not anymore. For The Game Awards, five picks that get gaming right: Resident Evil, Return to Silent Hill, Fallout, Side Quest, and Tomorrow, and Tomorrow, and Tomorrow.",
+ "hashtags": [
+  "TheGameAwards",
+  "VideoGames",
+  "Fallout",
+  "ResidentEvil"
+ ],
+ "altText": [
+  "Cover: video game adaptations finally got good, six picks for Game Awards week.",
+  "Pull quote calling Fallout a shining example of a video game adaptation done right.",
+  "Pick one: Resident Evil poster with a short blurb.",
+  "Pick two: Return to Silent Hill poster with a short blurb.",
+  "Pick three: Fallout poster with a short blurb.",
+  "Pick four: Side Quest poster with a short blurb.",
+  "Pick five: Tomorrow, and Tomorrow, and Tomorrow book cover with a short blurb.",
+  "Closing card pointing to more picks in Today's Pix."
+ ],
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg"
+ ],
+ "note": "Phase 1 automation test, made headless in the cloud. Not for posting without review."
+}
